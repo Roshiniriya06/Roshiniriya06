@@ -100,9 +100,9 @@ Academic hands-on work exploring CI/CD workflows, build automation and DevOps pr
 
 ### 📊 Retail Customer Value & Retention Analytics
 
-**Collaborative project · Python · Customer Analytics · Machine Learning**
+**Official GitHub collaborator · Python · Customer Analytics · Machine Learning**
 
-Worked on an end-to-end analytics project using the UCI Online Retail dataset to explore customer value, purchasing behaviour and retention. The workflow covers data cleaning, exploratory analysis, RFM segmentation, customer lifetime value prediction, cohort retention, churn modelling, product and pricing analysis, forecasting, and a Streamlit dashboard.
+A collaborative end-to-end analytics project using the UCI Online Retail dataset to explore customer value, purchasing behaviour and retention. The workflow covers data cleaning, exploratory analysis, RFM segmentation, customer lifetime value prediction, cohort retention, churn modelling, product and pricing analysis, forecasting, and a Streamlit dashboard.
 
 **Project highlights:** customer segmentation, BG/NBD and Gamma-Gamma CLV modelling, churn prediction, and business-focused insights to identify high-value customers and retention opportunities.
 
