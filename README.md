@@ -1,105 +1,167 @@
-<!-- Header -->
+<!-- ===================== PROFILE HEADER ===================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:334155,100:0f766e&height=190&section=header&text=Roshini%20Riya&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20Data%20Analytics%20%7C%20Explainable%20AI&descAlignY=60&descSize=16" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Roshini+Riya;AI+%26+ML+Undergraduate;Data+%26+Explainable+AI+Enthusiast" alt="Typing introduction" />
 
-<a href="mailto:roshiniriya101@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0f766e?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Roshiniriya06"><img src="https://img.shields.io/badge/GitHub-Roshiniriya06-24292e?style=for-the-badge&logo=github&logoColor=white" /></a>
+<p>
+  <a href="mailto:roshiniriya101@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=67E8F9" /></a>
+  <a href="https://github.com/Roshiniriya06"><img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" /></a>
+</p>
+
+<img src="https://img.shields.io/badge/AI%20%26%20ML-0B1220?style=flat-square&logo=python&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-0B1220?style=flat-square&logo=powerbi&logoColor=FACC15" />
+<img src="https://img.shields.io/badge/EXPLAINABLE%20AI-0B1220?style=flat-square&logo=tensorflow&logoColor=A78BFA" />
 
 </div>
 
-## About me
+---
 
-I'm a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at **SRM Institute of Science and Technology**.
+## 01 / ABOUT
 
-I'm interested in working with data and AI to solve real-world problems. My areas of interest include **Business Intelligence, Data Analytics and Explainable AI**. I enjoy learning how machine learning models work and how their results can be made easier to understand.
+~~~yaml
+name: Roshini Riya M
+education: B.Tech - Computer Science & Engineering (AI & ML)
+university: SRM Institute of Science and Technology
+graduation: 2027
+cgpa: 8.33
+interests:
+  - Business Intelligence
+  - Data Analytics
+  - Explainable AI
+currently:
+  - Weather-integrated air quality prediction
+~~~
 
-- 🎓 B.Tech CSE (AI & ML), 2023–2027
-- 📊 CGPA: **8.33**
-- 🔭 Currently working on explainable, weather-integrated air quality prediction across Indian cities.
-- 🌱 Exploring data analytics, deep learning and explainable AI.
+I'm an AI & ML undergraduate interested in using data and machine learning to understand real-world problems. I like exploring how models work, how their predictions can be explained, and how data can support better decisions.
 
-## Featured projects
+## 02 / CURRENT RESEARCH
 
-### 🌦️ Explainable AI for Weather-Integrated Air Quality Prediction
-**Ongoing research project | Team of 2**
+### <img src="https://img.shields.io/badge/ONGOING-7C3AED?style=flat-square" /> Explainable AI for Weather-Integrated Air Quality Prediction
 
-Designing an AQI prediction framework that combines pollutant measurements (PM2.5, PM10 and NO2) with weather features such as temperature, humidity and wind speed. Planned work includes cross-city generalisation, seasonal analysis and SHAP explanations.
+A major research project exploring AQI prediction across Indian cities by combining pollutant measurements (PM2.5, PM10 and NO2) with weather features such as temperature, humidity and wind speed.
 
-### 🩸 [White Blood Cell Segmentation and Classification](https://github.com/Roshiniriya06/white-blood-cell-classification)
-**Deep Learning | Minor project**
+**Planned evaluation:** pollutant-only vs weather-integrated models, leave-one-city-out generalisation, seasonal analysis and SHAP explanations.
 
-Built a framework combining transfer-learning classifiers (ResNet50, MobileNetV2 and EfficientNet), Attention U-Net segmentation, class-conditional DCGAN augmentation and Grad-CAM explanations. ResNet50 achieved the best classification accuracy of **83.6%** in the project evaluation.
+## 03 / SELECTED PROJECTS
 
-### 🫁 [Multi-Class Lung Disease Classification](https://github.com/Roshiniriya06)
-**EfficientNet-B0 | NVIDIA NGC**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Developed a chest X-ray classification workflow with preprocessing, data augmentation and Grad-CAM explanations, and deployed it in an NVIDIA NGC container for reproducible execution.
+### 🩸 White Blood Cell Classification
 
-### 🧍 [PhysioGuard – Real-Time Postural Assessment](https://github.com/Roshiniriya06/PhysioGuard)
-**Computer Vision | MediaPipe | OpenCV**
+**Deep Learning · Computer Vision**
 
-Built a webcam-based posture monitoring system that checks joint angles and provides immediate feedback, with session tracking to follow posture accuracy over time.
+A unified framework using ResNet50, MobileNetV2 and EfficientNet classifiers, Attention U-Net nucleus segmentation, class-conditional DCGAN augmentation and Grad-CAM explanations.
 
-### ⚙️ [DevOps Projects](https://github.com/Roshiniriya06?tab=repositories)
-Hands-on academic work involving DevOps workflows, Jenkins, Maven and containerised applications.
+**Best result:** ResNet50 – 83.6% classification accuracy.
 
-## Technical skills
+[↗ View project repository](https://github.com/Roshiniriya06/white-blood-cell-classification)
 
-**Programming**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=flat-square&logo=mathworks&logoColor=white)
-![ABAP](https://img.shields.io/badge/SAP%20ABAP%20Cloud-0FA6A6?style=flat-square&logo=sap&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Data and analytics**
-<br/>
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+### 🫁 Lung Disease Classification
 
-**AI, machine learning and tools**
-<br/>
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![NVIDIA NGC](https://img.shields.io/badge/NVIDIA%20NGC-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile%2FScrum-0052CC?style=flat-square)
+**EfficientNet-B0 · NVIDIA NGC**
 
-## Research and achievements
+A multi-class chest X-ray classification project with preprocessing, augmentation and Grad-CAM explanations. Deployed in an NVIDIA NGC container for reproducible execution.
+
+[↗ Browse my repositories](https://github.com/Roshiniriya06?tab=repositories)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧍 PhysioGuard
+
+**MediaPipe · OpenCV**
+
+A real-time webcam posture monitoring system that checks joint angles, provides instant corrective feedback and tracks posture accuracy across sessions.
+
+[↗ View project repository](https://github.com/Roshiniriya06/PhysioGuard)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ DevOps & Automation Labs
+
+**Jenkins · Maven · DevOps**
+
+Academic hands-on work exploring CI/CD workflows, build automation and DevOps practices.
+
+[↗ Browse my repositories](https://github.com/Roshiniriya06?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## 04 / TECH STACK
+
+<div align="center">
+
+**LANGUAGES & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=python,matlab,java,git,github" alt="Programming and development tools" />
+
+**DATA & BUSINESS INTELLIGENCE**
+
+<img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=mysql&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/Power%20BI-111827?style=for-the-badge&logo=powerbi&logoColor=FACC15" />
+<img src="https://img.shields.io/badge/Tableau-111827?style=for-the-badge&logo=tableau&logoColor=60A5FA" />
+<img src="https://img.shields.io/badge/Excel-111827?style=for-the-badge&logo=microsoftexcel&logoColor=4ADE80" />
+
+**AI / ML & TOOLS**
+
+<img src="https://img.shields.io/badge/Deep%20Learning-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+<img src="https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/MediaPipe-111827?style=for-the-badge&logo=google&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/NVIDIA%20NGC-111827?style=for-the-badge&logo=nvidia&logoColor=76B900" />
+<img src="https://img.shields.io/badge/SAP%20ABAP%20Cloud-111827?style=for-the-badge&logo=sap&logoColor=0FA6A6" />
+
+</div>
+
+## 05 / RESEARCH & ACHIEVEMENTS
 
 - Co-authored **“A Unified Deep Learning Framework for White Blood Cell Classification, Segmentation, and Synthetic Data Augmentation with Explainable AI.”**
-- Presented the research paper at **PEACE 2026**, K. Ramakrishnan College of Technology (27–28 March 2026).
+- Presented the research paper at **PEACE 2026**, K. Ramakrishnan College of Technology, on 27–28 March 2026.
 - The paper was included for online publication.
 
-## Certifications
+## 06 / CERTIFICATIONS
 
-- **SAP Certified – Back-End Developer, ABAP Cloud** (April 2026; valid through April 2027)
-- **Data Analysis – SQL, Tableau, Power BI & Excel**, Udemy (December 2026)
-- Excel Using AI Workshop, OfficeMaster (April 2026)
-- DBMS Course – Certificate of Excellence, Scaler Topics (March 2025)
-- MATLAB Onramp and Image Processing Onramp, MathWorks (2025)
+| Certification | Issuer |
+|---|---|
+| SAP Certified – Back-End Developer, ABAP Cloud | SAP · Apr 2026 |
+| Data Analysis – SQL, Tableau, Power BI & Excel | Udemy · Dec 2026 |
+| Excel Using AI Workshop | OfficeMaster · Apr 2026 |
+| DBMS – Certificate of Excellence | Scaler Topics · Mar 2025 |
+| MATLAB Onramp & Image Processing Onramp | MathWorks · 2025 |
 
-## GitHub activity
+## 07 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Roshiniriya06&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roshiniriya06&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Roshiniriya06&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roshiniriya06&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Roshiniriya06&hide_border=true&theme=transparent" alt="GitHub contribution streak" width="70%" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Roshiniriya06&hide_border=true&background=0D1117&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 
 </div>
 
-## Let's connect
-
-I'm always open to learning, collaborating on projects and connecting with people working in AI, data and technology.
-
-📧 **Email:** [roshiniriya101@gmail.com](mailto:roshiniriya101@gmail.com)  
-💻 **GitHub:** [@Roshiniriya06](https://github.com/Roshiniriya06)  
-🔗 **LinkedIn:** Coming soon
+---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:334155,100:0f766e&height=100&section=footer" width="100%" />
+
+### Let's build something meaningful.
+
+**Interested in AI · Data · Business Intelligence · Explainability**
+
+<a href="mailto:roshiniriya101@gmail.com">GET IN TOUCH ↗</a>
+
+<br/><br/>
+
+<sub>Thanks for stopping by · Roshini Riya</sub>
+
 </div>
