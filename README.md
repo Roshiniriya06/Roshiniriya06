@@ -98,6 +98,18 @@ Academic hands-on work exploring CI/CD workflows, build automation and DevOps pr
 </tr>
 </table>
 
+### 📊 Retail Customer Value & Retention Analytics
+
+**Collaborative project · Python · Customer Analytics · Machine Learning**
+
+Worked on an end-to-end analytics project using the UCI Online Retail dataset to explore customer value, purchasing behaviour and retention. The workflow covers data cleaning, exploratory analysis, RFM segmentation, customer lifetime value prediction, cohort retention, churn modelling, product and pricing analysis, forecasting, and a Streamlit dashboard.
+
+**Project highlights:** customer segmentation, BG/NBD and Gamma-Gamma CLV modelling, churn prediction, and business-focused insights to identify high-value customers and retention opportunities.
+
+[↗ View collaborative project repository](https://github.com/adhithyaganesh17/retail-customer-analytics)
+
+<sub>Repository by <a href="https://github.com/adhithyaganesh17">Adhithya Ganesh</a>.</sub>
+
 ## 04 / TECH STACK
 
 <div align="center">
